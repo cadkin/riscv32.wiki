@@ -1,4 +1,3 @@
-# Vivado Project Mode
 ### Setup
 You can setup the repository for development on a NEXYS4 FPGA fairly easily.
 1. Download and install [Vivado 2020.2](https://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/vivado-design-tools/2020-2.html)
