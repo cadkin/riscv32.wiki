@@ -1,4 +1,4 @@
-This document documents the use of the build system.
+This page documents the use of the build system.
 
 ### Configuration
 
