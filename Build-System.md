@@ -63,6 +63,12 @@ This simply drops you into a Vivado TCL console for running various commands. Us
 $ make tcl_console
 ```
 
+#### serial
+This opens a serial console using `screen`. By default, it uses device `/dev/ttyUSB1` at `115200` baud. To exit screen, type `ctrl-a` then `k` to close.
+```
+$ make serial
+```
+
 #### clean
 This target removes the `build` directory so that a fresh build can be made. Note that this does not remove the `ip` directory so IP cores do not need to be regenerated.
 ```
