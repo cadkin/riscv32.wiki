@@ -1,22 +1,22 @@
 # Setting up and testing RISC-V Core
 ## Initial Vivado Setup
 1. Create New Project.
-3. Give the project a name and location.
-4. Keep Project Type as RTL Project.
-5. In Add Sources, add `[REPO]/src` directory.
-6. In Add Constraints, add `[REPO]/constr/riscvcore_[YOUR BOARD]`.
-7. Select your board. Example: `xc7a100tcsg324`.
-8. Click Finish.
-9. If not done in step 5, add all sources in `[REPO]/src` directory to Design Sources.
-10. If not done in step 6, add constraints for your board in `[REPO]/constrs` directory to Constraints.
-11. Add `[REPO]/sims` directory to Simulation Sources.
-12. Add each file in `[REPO]/wcfg` (not directory) to Simulation Sources.
-13. Change hierarchy to match below.
+2. Give the project a name and location.
+3. Keep Project Type as RTL Project.
+4. In Add Sources, add `[REPO]/src` directory.
+5. In Add Constraints, add `[REPO]/constr/riscvcore_[YOUR BOARD]`.
+6. Select your board. Example: `xc7a100tcsg324`.
+7. Click Finish.
+8. If not done in step 5, add all sources in `[REPO]/src` directory to Design Sources.
+9. If not done in step 6, add constraints for your board in `[REPO]/constrs` directory to Constraints.
+10. Add `[REPO]/sims` directory to Simulation Sources.
+11. Add each file in `[REPO]/wcfg` (not directory) to Simulation Sources.
+12. Change hierarchy to match below.
 
 ![Hierarchy](images/src_hierarchy.png)
 
-14. Go to `Settings > IP > IP Cache > Cache scope` and change to Disabled
-15. Create 8 Block RAM Cells. After creating one, use right-click > Copy IP... to speed up the process.
+13. Go to `Settings > IP > IP Cache > Cache scope` and change to Disabled
+14. Create 8 Block RAM Cells. After creating one, use right-click > Copy IP... to speed up the process.
 ```
 Block RAM Cells
 
@@ -39,7 +39,7 @@ Uncheck Primitives Output Register and RSTA Pin
 Other Options:
 Check Fill Remaining Memory Locations
 ```
-16. To test on FPGA, set core to use BRAM in mem_controller.sv. Change USE_SRAM to 0.
+15. To test on FPGA, set core to use BRAM in mem_controller.sv. Change USE_SRAM to 0.
 ```
 Line 168: mem_interface #(.USE_SRAM(0))...
 ```
