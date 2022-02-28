@@ -15,7 +15,8 @@
 
 ![Hierarchy](images/src_hierarchy.png)
 
-13. Create 8 Block RAM Cells. After creating one, use right-click > Copy IP... to speed up the process.
+14. Go to `Settings > IP > IP Cache > Cache scope` and change to Disabled
+15. Create 8 Block RAM Cells. After creating one, use right-click > Copy IP... to speed up the process.
 ```
 Block RAM Cells
 
@@ -38,7 +39,7 @@ Uncheck Primitives Output Register and RSTA Pin
 Other Options:
 Check Fill Remaining Memory Locations
 ```
-14. To test on FPGA, set core to use BRAM in mem_controller.sv. Change USE_SRAM to 0.
+16. To test on FPGA, set core to use BRAM in mem_controller.sv. Change USE_SRAM to 0.
 ```
 Line 168: mem_interface #(.USE_SRAM(0))...
 ```
