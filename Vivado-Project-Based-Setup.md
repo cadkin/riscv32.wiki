@@ -92,5 +92,5 @@ source scripts/prog/tcl/loadcoe.tcl
 7. Click Program device > Program
 
 ## Simulating Core
-1. In Simulation Sources, right-click `tb_rvtop.sv` and click Set as Top.
+1. In Simulation Sources, right-click `tb_riscv_top.sv` and click Set as Top.
 2. Click Run Simulation > Run Behavioral Simulation
