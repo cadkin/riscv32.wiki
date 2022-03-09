@@ -1,4 +1,8 @@
 This page lists pipeline hazard scenarios and how the core handles them, either with stalling or forwarding.
+## Arrow Color Meanings
+* Blue - Pipeline registers match
+* Red - Normal flow of data without forwarding
+* Green - Path of forwarded data
 
 # Load Hazard
 ## Signals Involved
