@@ -111,5 +111,5 @@ Forward WB to EX.
 ## Solution
 Forward MEM to MEM.
 ## Diagram
-![ONENOTE_oYJ6UGa1L0](https://user-images.githubusercontent.com/42788478/157795413-e016505f-f442-440f-bd91-39d82fd6e3f5.png)
+![ONENOTE_yv1s09j1fI](https://user-images.githubusercontent.com/42788478/157795670-c3723359-a8cd-4351-b8f7-e15904e4b400.png)
 
