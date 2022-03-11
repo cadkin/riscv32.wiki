@@ -15,7 +15,7 @@ This page lists pipeline hazard scenarios and how the core handles them, either 
 ## Solution
 Stall pipeline.
 ## Diagram
-![ONENOTE_72vbEoxl5u](https://user-images.githubusercontent.com/42788478/157359963-1a8bb1b0-8922-4de2-9839-9f7935b06e0e.png)
+![ONENOTE_UiWZP2xuIn](https://user-images.githubusercontent.com/42788478/157791158-68af45ed-5158-4c93-b7c5-4ea50fc789dc.png)
 
 # Branch Hazard 1
 ## Signals Involved
