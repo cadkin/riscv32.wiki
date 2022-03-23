@@ -43,7 +43,7 @@ Stall pipeline until forwardable like in Branch Hazard 2
 * hzi6
 * hzi7
 ## Solution
-Stall pipeline.
+Stall pipeline until forwardable like in Branch Hazard 3
 ## Diagram
 ![ONENOTE_GUce1dmiTM](https://user-images.githubusercontent.com/42788478/157791852-58aa609e-5e82-484b-9a20-f6eea57d1588.png)
 
