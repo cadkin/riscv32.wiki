@@ -28,7 +28,7 @@ Stall pipeline.
 * hzi6
 * hzi7
 ## Solution
-Stall pipeline.
+Stall pipeline until forwardable like in Branch Hazard 2
 ## Diagram
 ![ONENOTE_abWgvPNXSm](https://user-images.githubusercontent.com/42788478/157359988-92eb10b4-1cef-40f4-a9c7-5e4cf07045fc.png)
 
