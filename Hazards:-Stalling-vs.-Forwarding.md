@@ -89,7 +89,7 @@ Forward EX to EX.
 * cond1_2
 * cond2_2
 ## Solution
-Forward MEM to EX.
+Forward MEM to EX. (NOTE: Can also handle Store Hazards)
 ## Diagram
 ![ONENOTE_XZDsAam6ct](https://user-images.githubusercontent.com/42788478/157791987-7b959f14-ad61-4b7c-a49c-17621b0f4acc.png)
 
@@ -99,7 +99,7 @@ Forward MEM to EX.
 * cond1_3
 * cond2_3
 ## Solution
-Forward WB to EX.
+Forward WB to EX. (NOTE: Can also handle Store Hazards)
 ## Diagram
 ![ONENOTE_LHQBdAkG8P](https://user-images.githubusercontent.com/42788478/157792019-a3b29d10-f496-4635-b34e-021e6d7eed78.png)
 
